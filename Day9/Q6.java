@@ -1,5 +1,3 @@
-//
-package Day9;
 import java.util.*;
 public class Q6 {
     public static boolean isPalindrome(String s){
